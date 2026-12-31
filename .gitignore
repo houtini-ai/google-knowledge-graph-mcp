@@ -39,3 +39,8 @@ coverage/
 
 # Local Claude session config
 .claude/
+
+# Notes for coding agents and handovers, kept locally
+/CLAUDE.md
+/AGENTS.md
+/HANDOVER*.md
